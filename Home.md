@@ -1,4 +1,4 @@
-The Logback Contributions project provides community supported extensions to the [Logback](http://logback.qos.ch) logging framework.
+The logback-contrib project provides community supported extensions to the [Logback](http://logback.qos.ch) logging framework. This differs from logback-extensions mostly in licensing.
 
 Have a question?  Use the [Mailing Lists](http://logback.qos.ch/mailinglist.html).
 
