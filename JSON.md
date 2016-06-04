@@ -1,11 +1,11 @@
 The Logback JSON extension allows log messages to be formatted as [JSON](http://www.json.org).  It must be paired with another extension that enables your desired JSON Processor (see below).
 
-This extension is organized as 2 modules:
+This extension is organized as 3 modules:
 
 - `logback-ext-json-core`: Provides base classes needed for handling any type of logging event.
+- `logback-ext-json-access`: Provides classes for formatting access Logback [IAccessEvent]
+(http://logback.qos.ch/apidocs/ch/qos/logback/access/spi/IAccessEvent.html) events.
 - `logback-ext-json-classic`: Provides classes for formatting standard Logback [ILoggingEvent](http://logback.qos.ch/apidocs/ch/qos/logback/classic/spi/ILoggingEvent.html) events.
-
-A 3rd module for handling Logback [access events](http://logback.qos.ch/access.html) does not currently exist, but can be added by the community.
 
 ## JSON Processor
 
