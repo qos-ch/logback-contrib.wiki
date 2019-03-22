@@ -15,7 +15,7 @@ The `logback-ext-jackson` module is currently the only out-of-the-box JSON Proce
 
 ## Usage
 
-1. Add the following .jars to your application's classpath:
+### 1. Add the following .jars to your application's classpath:
 <table>
   <tr>
     <th>Jar</th>
@@ -60,5 +60,7 @@ The `logback-ext-jackson` module is currently the only out-of-the-box JSON Proce
   </tr>
 </table>
 <b><sup>1</sup></b> Logback Extensions compiles against Jackson 1.9.5 or later, but should work with most earlier Jackson versions.
-2. Configure `logback.xml`
+
+
+### 2. Configure `logback.xml`
 Example TBD
